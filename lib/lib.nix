@@ -26,7 +26,6 @@
   mkDebRosPackage = {
     rosDistro,
     deb,
-    python ? pkgs.python310,
     debianName ? null,
     pname ?
       stripRosDebPrefix rosDistro (

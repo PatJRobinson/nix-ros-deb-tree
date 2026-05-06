@@ -59,7 +59,7 @@
         ++ lib.optional autoPatchelf pkgs.autoPatchelfHook
         ++ nativeBuildInputs;
 
-      buildInputs = buildInputs ++ extraAutoPatchelfLibs ++ resolvedDeps ++ [python];
+      buildInputs = buildInputs ++ extraAutoPatchelfLibs ++ resolvedDeps;
       propagatedBuildInputs = propagatedBuildInputs ++ resolvedDeps;
 
       unpackPhase = ''
